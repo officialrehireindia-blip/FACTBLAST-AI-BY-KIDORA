@@ -1,0 +1,6 @@
+{
+  "name": "FactBlast",
+  "description": "An AI-powered educational quiz host for Indian school students (Classes 3–12).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
